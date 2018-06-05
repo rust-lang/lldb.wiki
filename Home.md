@@ -25,7 +25,7 @@ Rebasing to a newer version is possible (I hope!) but I have not attempted it.
 
 # Features
 
-On the whole the new plugin doesn't offer a lot beyond the status quo ante.  Instead, it's main benefit is that it unblocks future improvements to Rust debuginfo.
+On the whole the new plugin doesn't offer a lot beyond the status quo ante.  Instead, its main benefit is that it unblocks future improvements to Rust debuginfo.
 
 However, the Rust plugin does have a better understanding of Rust debuginfo than the previous approach of using the C++ plugin.  In particular, Rust `enum` types are directly understood, and `print` will show the active variant.
 
