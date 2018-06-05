@@ -23,6 +23,12 @@ Last Changed Date: 2017-10-17 08:28:14 -0600 (Tue, 17 Oct 2017)
 
 Rebasing to a newer version is possible (I hope!) but I have not attempted it.
 
+Be sure to use the `rust` branch.  That is where all development is done.
+
+# Pull Requests
+
+Pull requests are gratefully accepted.  Be sure to use the `rust` branch.  Please include a test case if possible.
+
 # Features
 
 On the whole the new plugin doesn't offer a lot beyond the status quo ante.  Instead, its main benefit is that it unblocks future improvements to Rust debuginfo.
