@@ -1,27 +1,14 @@
 # Building
 
-You should follow the [upstream build instructions for lldb](https://lldb.llvm.org/build.html).  However, I have only built the Rust-enabled version of lldb using specific versions of LLVM and clang:
+You should follow the [upstream build instructions for lldb](https://lldb.llvm.org/build.html).  However, I have only built the Rust-enabled version of lldb using specific versions of LLVM and clang.  Note that the LLVM version in use is the one from rust-llvm's "rust-llvm-release-6-0-0" branch.
 
 ```
 $ git rev-parse HEAD
-0d8a696cebc1ccb27ec85f026ab170b40cd06192
+9ad4b7e8d7d1618fc9686aa8d3d0b4de3b7a6f36
 $ cd tools/clang/
-$ svn info
-Path: .
-Working Copy Root Path: /home/tromey/gdb/LLDB/llvm/tools/clang
-URL: http://llvm.org/svn/llvm-project/cfe/trunk
-Relative URL: ^/cfe/trunk
-Repository Root: http://llvm.org/svn/llvm-project
-Repository UUID: 91177308-0d34-0410-b5e6-96231b3b80d8
-Revision: 316010
-Node Kind: directory
-Schedule: normal
-Last Changed Author: hahnfeld
-Last Changed Rev: 316001
-Last Changed Date: 2017-10-17 08:28:14 -0600 (Tue, 17 Oct 2017)
+$ git rev-parse HEAD
+2f27999df400d17b33cdd412fdd606a88208dfcc
 ```
-
-Rebasing to a newer version is possible (I hope!) but I have not attempted it.
 
 Be sure to use the `rust` branch.  That is where all development is done.
 
