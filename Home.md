@@ -1,16 +1,6 @@
 # Building
 
-You should follow the [upstream build instructions for lldb](https://lldb.llvm.org/build.html).  However, I have only built the Rust-enabled version of lldb using specific versions of LLVM and clang.  Note that the LLVM version in use is the one from rust-llvm's "rust-llvm-release-8-0-0-v2" branch.
-
-```
-$ git rev-parse HEAD
-b5a1af6e46b81490a7bc9de6901028a6f9c8ab44
-$ cd tools/clang/
-$ git rev-parse HEAD
-032312dd0140a7074c9b89d305fe44eb0e44e407
-```
-
-Be sure to use the `rust-release-80-v2` branch.  That is where all development is done.
+You should follow the [upstream build instructions for lldb](https://lldb.llvm.org/build.html).  These sources updated to upstream branch 8.0 can be found at: https://github.com/rust-lang/llvm-project/tree/rustc/8.0-2019-01-16
 
 # Pull Requests
 
