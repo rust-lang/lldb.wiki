@@ -1,6 +1,6 @@
 # Building
 
-You should follow the [upstream build instructions for lldb](https://lldb.llvm.org/build.html).  These sources updated to upstream branch 8.0 can be found at: https://github.com/rust-lang/llvm-project/tree/rustc/8.0-2019-01-16
+You should follow the [upstream build instructions for lldb](https://lldb.llvm.org/resources/build.html).  These sources updated to upstream branch 8.0 can be found at: https://github.com/rust-lang/llvm-project/tree/rustc/8.0-2019-01-16
 
 # Pull Requests
 
